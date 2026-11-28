@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-24T20:34:12",
+  "generated_at": "2026-11-28T22:14:44",
   "categories": [
     {
       "name": "DRINK SPECIAL",
@@ -472,7 +472,7 @@
         {
           "name": "WHITE RUSSIAN",
           "ingredients": "VODKA, KAHLUA, PANNA",
-          "price": 8.0
+          "price": 8
         },
         {
           "name": "MIDORI SOUR",
@@ -502,7 +502,7 @@
         {
           "name": "NEGROSKY",
           "ingredients": "VODKA, CAMPARI, VERMOUTH ROSSO",
-          "price": 8.0
+          "price": 8
         },
         {
           "name": "VODKA LEMON",
@@ -512,7 +512,7 @@
         {
           "name": "ORANGE BLOSSOM",
           "ingredients": "GIN, SUCCO D'ARANCIA",
-          "price": 8.0
+          "price": 8
         },
         {
           "name": "GIN SOUR",
@@ -637,7 +637,7 @@
         {
           "name": "ORGASM",
           "ingredients": "COINTREAU, BAILEYS, GRAND MARNIER",
-          "price": 8.0
+          "price": 8
         }
       ]
     },
@@ -1102,7 +1102,7 @@
         {
           "name": "VIRGIN COLADA",
           "ingredients": "SUCCO DI ANANAS, SCIROPPO DI COCCO",
-          "price": 7
+          "price": 7.0
         },
         {
           "name": "VIRGIN MOJITO",
@@ -1128,6 +1128,11 @@
           "name": "BRUSCHETTONE SOLE E FUOCO",
           "ingredients": "BRUSCHETTONE CON POMODORINI GIALLE E ROSSI",
           "price": 6
+        },
+        {
+          "name": "BRUSCHETTONE FORGIA ARDENTE",
+          "ingredients": "CREMA DI PEPERONI, SPIANATA PICCANTE E SCAMORZA DOLCE",
+          "price": 8.0
         },
         {
           "name": "BRUSCHETTONE 4 CILINDRI",
