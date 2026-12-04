@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T23:26:47",
+  "generated_at": "2026-12-04T20:03:33",
   "categories": [
     {
       "name": "DRINK SPECIAL",
@@ -1084,11 +1084,6 @@
     {
       "name": "FOOD",
       "items": [
-        {
-          "name": "BRUSCHETTONE CARLINGA DEL PORCINO",
-          "ingredients": "CREMA FUNGHI PORCINI, PANCETTA ARROTOLATA E SCAMORZA DOLCE",
-          "price": 8
-        },
         {
           "name": "BRUSCHETTONE LINEA DI FUSIONE",
           "ingredients": "RUCOLA, SPECK, POMODORINO GIALLO E ROSSO E SCAMORZA",
