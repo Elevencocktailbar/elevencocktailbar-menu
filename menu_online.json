@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T20:03:33",
+  "generated_at": "2026-12-17T21:08:36",
   "categories": [
     {
       "name": "DRINK SPECIAL",
@@ -647,112 +647,87 @@
         {
           "name": "GIL",
           "ingredients": "",
-          "price": 23
-        },
-        {
-          "name": "GIN MARE",
-          "ingredients": "",
-          "price": 15.5
+          "price": 17.5
         },
         {
           "name": "TANQUERAY SEVILLA",
           "ingredients": "",
-          "price": 14
+          "price": 9.5
         },
         {
           "name": "ROKU",
           "ingredients": "",
-          "price": 14
-        },
-        {
-          "name": "BOMBAY SAPPHIRE",
-          "ingredients": "",
-          "price": 10
+          "price": 10.5
         },
         {
           "name": "MALFY ARANCIA",
           "ingredients": "",
-          "price": 12.5
+          "price": 10.5
         },
         {
           "name": "ELEPHANT",
           "ingredients": "",
-          "price": 23
+          "price": 14.5
         },
         {
           "name": "DOLCE VITA POMPELMO",
           "ingredients": "",
-          "price": 12
+          "price": 8.5
         },
         {
           "name": "MALFY LEMON",
           "ingredients": "",
-          "price": 12.5
+          "price": 10.5
         },
         {
           "name": "GIN DEL PROFESSORE",
           "ingredients": "",
-          "price": 20
+          "price": 13.0
         },
         {
           "name": "PLAYMOUTH",
           "ingredients": "",
-          "price": 12
-        },
-        {
-          "name": "NORDES",
-          "ingredients": "",
-          "price": 15
+          "price": 9.0
         },
         {
           "name": "ENGINE",
           "ingredients": "",
-          "price": 20
+          "price": 13.5
         },
         {
           "name": "AVIATION",
           "ingredients": "",
-          "price": 15
+          "price": 12.0
         },
         {
           "name": "MARTIN MILLER'S",
           "ingredients": "",
-          "price": 15.5
+          "price": 12.0
         },
         {
           "name": "N? 3",
           "ingredients": "",
-          "price": 20
-        },
-        {
-          "name": "HENDRICK'S",
-          "ingredients": "",
-          "price": 13
+          "price": 12.0
         },
         {
           "name": "MALFY",
           "ingredients": "",
-          "price": 10
+          "price": 10.5
         },
         {
           "name": "MALFY POMPELMO",
           "ingredients": "",
-          "price": 12.5
-        },
-        {
-          "name": "MONKEY 47",
-          "ingredients": "",
-          "price": 24
+          "price": 11.0
         },
         {
           "name": "TANQUERAY TEN",
           "ingredients": "",
-          "price": 15.5
+          "price": 10.0
         },
         {
           "name": "BULLDOG",
           "ingredients": "",
-          "price": 10.5
+          "price": 9.0
         }
       ]
     },
@@ -762,92 +737,52 @@
         {
           "name": "BULLEIT BOURBON",
           "ingredients": "",
-          "price": 9
+          "price": 7.0
         },
         {
           "name": "CROW ROYALE",
           "ingredients": "",
-          "price": 13
-        },
-        {
-          "name": "TALISKER 10",
-          "ingredients": "",
-          "price": 15
-        },
-        {
-          "name": "WILD TURKEY",
-          "ingredients": "",
-          "price": 10
+          "price": 8.0
         },
         {
           "name": "PLATTE VALLEY",
           "ingredients": "",
-          "price": 12
-        },
-        {
-          "name": "BULLEIT RYE",
-          "ingredients": "",
-          "price": 11
+          "price": 9.0
         },
         {
           "name": "JACK DANIEL'S APPLE",
           "ingredients": "",
-          "price": 7
+          "price": 6.5
         },
         {
           "name": "JACK DANIEL'S FIRE",
           "ingredients": "",
-          "price": 8
+          "price": 6.5
         },
         {
           "name": "TENJAKU",
           "ingredients": "",
-          "price": 11
-        },
-        {
-          "name": "BOWMORE",
-          "ingredients": "",
-          "price": 13
-        },
-        {
-          "name": "JACK DANIEL'S",
-          "ingredients": "",
-          "price": 6
+          "price": 8.0
         },
         {
           "name": "JIM BEAM",
           "ingredients": "",
-          "price": 8
+          "price": 6.0
         },
         {
           "name": "J & B",
           "ingredients": "",
-          "price": 8
-        },
-        {
-          "name": "BUSHMILLS",
-          "ingredients": "",
-          "price": 10
-        },
-        {
-          "name": "MAKER'S MARK",
-          "ingredients": "",
-          "price": 11.5
-        },
-        {
-          "name": "JACK DANIEL'S RYE",
-          "ingredients": "",
-          "price": 8
+          "price": 6.0
         },
         {
           "name": "JAMESON",
           "ingredients": "",
-          "price": 8
+          "price": 6.0
         },
         {
           "name": "JACK DANIEL'S HONEY",
           "ingredients": "",
-          "price": 7
+          "price": 6.5
         }
       ]
     },
@@ -857,57 +792,37 @@
         {
           "name": "KRAKEN",
           "ingredients": "",
-          "price": 10
-        },
-        {
-          "name": "ST. JAMES",
-          "ingredients": "",
-          "price": 10
-        },
-        {
-          "name": "CAPITAN MORGAN",
-          "ingredients": "",
-          "price": 8
+          "price": 7.5
         },
         {
           "name": "GOSLING",
           "ingredients": "",
-          "price": 8
-        },
-        {
-          "name": "LA MAUNY",
-          "ingredients": "",
-          "price": 10
+          "price": 7.0
         },
         {
           "name": "DON PAPA",
           "ingredients": "",
-          "price": 15
+          "price": 12.0
         },
         {
           "name": "ABUELO",
           "ingredients": "",
-          "price": 8
+          "price": 7.0
         },
         {
           "name": "BRUGAL",
           "ingredients": "",
-          "price": 8
-        },
-        {
-          "name": "DIPLOMATICO",
-          "ingredients": "",
-          "price": 15
+          "price": 6.0
         },
         {
           "name": "HAVANA 3",
           "ingredients": "",
-          "price": 8
+          "price": 6.0
         },
         {
           "name": "PAMPERO ESPECIAL",
           "ingredients": "",
-          "price": 8
+          "price": 6.0
         }
       ]
     },
@@ -962,27 +877,27 @@
         {
           "name": "CHIMAY RED",
           "ingredients": "",
-          "price": 8
+          "price": 8.0
         },
         {
           "name": "LEFFE BLONDE",
           "ingredients": "",
-          "price": 6
+          "price": 5.0
         },
         {
           "name": "FRANZISKANER",
           "ingredients": "",
-          "price": 6
+          "price": 5.0
         },
         {
           "name": "BECK'",
           "ingredients": "",
-          "price": 4
+          "price": 4.0
         },
         {
           "name": "LA CHOUFFE",
           "ingredients": "",
-          "price": 8
+          "price": 7.0
         }
       ]
     },
