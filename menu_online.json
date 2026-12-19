@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T18:51:43",
+  "generated_at": "2026-12-19T19:10:59",
   "categories": [
     {
       "name": "DRINK SPECIAL",
@@ -652,7 +652,7 @@
         {
           "name": "TANQUERAY SEVILLA",
           "ingredients": "",
-          "price": 11.0
+          "price": 11
         },
         {
           "name": "ROKU",
@@ -682,7 +682,7 @@
         {
           "name": "GIN DEL PROFESSORE",
           "ingredients": "",
-          "price": 13.0
+          "price": 13
         },
         {
           "name": "PLYMOUTH",
@@ -707,7 +707,7 @@
         {
           "name": "N? 3",
           "ingredients": "",
-          "price": 13.0
+          "price": 13
         },
         {
           "name": "MALFY",
@@ -722,7 +722,7 @@
         {
           "name": "TANQUERAY TEN",
           "ingredients": "",
-          "price": 12.0
+          "price": 12
         },
         {
           "name": "BULLDOG",
@@ -740,9 +740,9 @@
           "price": 7
         },
         {
-          "name": "CROW ROYALE",
+          "name": "CROWN ROYALE",
           "ingredients": "",
-          "price": 8
+          "price": 8.0
         },
         {
           "name": "PLATTE VALLEY",
@@ -752,7 +752,7 @@
         {
           "name": "JACK DANIEL'S APPLE",
           "ingredients": "",
-          "price": 6
+          "price": 6.5
         },
         {
           "name": "JACK DANIEL'S FIRE",
@@ -822,7 +822,7 @@
         {
           "name": "PAMPERO ESPECIAL",
           "ingredients": "",
-          "price": 5
+          "price": 6.0
         }
       ]
     },
