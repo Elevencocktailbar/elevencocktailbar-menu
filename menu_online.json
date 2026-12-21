@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T19:10:17",
+  "generated_at": "2026-12-21T20:47:02",
   "categories": [
     {
       "name": "DRINK SPECIAL",
@@ -27,7 +27,7 @@
         {
           "name": "PEACH KISS",
           "ingredients": "VODKA, PASSOA, PEACHTREE, SUCCO D'ARANCIA, SCIROPPO FRAGOLA",
-          "price": 10
+          "price": 10.0
         },
         {
           "name": "BLU EYE",
@@ -860,12 +860,12 @@
       "name": "VINO BIANCO",
       "items": [
         {
-          "name": "GRILLO – Sicilia DOC",
+          "name": "GRILLO Calice – Sicilia DOC",
           "ingredients": "Vino bianco aromatico, con sentori di agrumi, pesca e frutta tropicale. Al palato fresco, morbido e piacevolmente sapido.",
           "price": 6.0
         },
         {
-          "name": "LUCIDO – Terre Siciliane IGP",
+          "name": "LUCIDO Calice – Terre Siciliane IGP",
           "ingredients": "Vino bianco fresco e delicato, con sentori di agrumi, mela verde e fiori bianchi. Al palato secco, equilibrato e piacevolmente fruttato.",
           "price": 6.0
         },
@@ -877,7 +877,7 @@
         {
           "name": "LUCIDO – Terre Siciliane IGP",
           "ingredients": "Vino bianco fresco e delicato, con sentori di agrumi, mela verde e fiori bianchi. Al palato secco, equilibrato e piacevolmente fruttato.",
-          "price": 20.0
+          "price": 20
         }
       ]
     },
@@ -885,7 +885,7 @@
       "name": "VINO ROSSO",
       "items": [
         {
-          "name": "NERO D’AVOLA – Sicilia DOC",
+          "name": "NERO D’AVOLA Calice – Sicilia DOC",
           "ingredients": "Vino rosso intenso, con sentori di ciliegia, prugna e frutti rossi maturi. Al palato corposo, morbido e persistente.",
           "price": 6.0
         },
@@ -895,14 +895,14 @@
           "price": 20.0
         },
         {
-          "name": "SYRAH – Terre Siciliane IGP",
+          "name": "SYRAH Calice – Terre Siciliane IGP",
           "ingredients": "Vino rosso strutturato, con sentori di mora, frutti di bosco e pepe nero. Al palato caldo, speziato e avvolgente.",
           "price": 6.0
         },
         {
           "name": "NERO D’AVOLA – Sicilia DOC",
           "ingredients": "Vino rosso intenso, con sentori di ciliegia, prugna e frutti rossi maturi. Al palato corposo, morbido e persistente.",
-          "price": 20.0
+          "price": 20
         }
       ]
     },
