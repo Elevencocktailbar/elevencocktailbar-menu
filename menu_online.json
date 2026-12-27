@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T20:47:02",
+  "generated_at": "2026-12-27T19:39:28",
   "categories": [
     {
       "name": "DRINK SPECIAL",
@@ -27,7 +27,7 @@
         {
           "name": "PEACH KISS",
           "ingredients": "VODKA, PASSOA, PEACHTREE, SUCCO D'ARANCIA, SCIROPPO FRAGOLA",
-          "price": 10.0
+          "price": 10
         },
         {
           "name": "BLU EYE",
@@ -860,19 +860,19 @@
       "name": "VINO BIANCO",
       "items": [
         {
-          "name": "GRILLO Calice – Sicilia DOC",
+          "name": "GRILLO Calice– Sicilia DOC",
           "ingredients": "Vino bianco aromatico, con sentori di agrumi, pesca e frutta tropicale. Al palato fresco, morbido e piacevolmente sapido.",
-          "price": 6.0
+          "price": 6
         },
         {
           "name": "LUCIDO Calice – Terre Siciliane IGP",
           "ingredients": "Vino bianco fresco e delicato, con sentori di agrumi, mela verde e fiori bianchi. Al palato secco, equilibrato e piacevolmente fruttato.",
-          "price": 6.0
+          "price": 6
         },
         {
           "name": "GRILLO – Sicilia DOC",
           "ingredients": "Vino bianco aromatico, con sentori di agrumi, pesca e frutta tropicale. Al palato fresco, morbido e piacevolmente sapido.",
-          "price": 20.0
+          "price": 20
         },
         {
           "name": "LUCIDO – Terre Siciliane IGP",
@@ -887,17 +887,17 @@
         {
           "name": "NERO D’AVOLA Calice – Sicilia DOC",
           "ingredients": "Vino rosso intenso, con sentori di ciliegia, prugna e frutti rossi maturi. Al palato corposo, morbido e persistente.",
-          "price": 6.0
+          "price": 6
         },
         {
           "name": "SYRAH – Terre Siciliane IGP",
           "ingredients": "Vino rosso strutturato, con sentori di mora, frutti di bosco e pepe nero. Al palato caldo, speziato e avvolgente.",
-          "price": 20.0
+          "price": 20
         },
         {
           "name": "SYRAH Calice – Terre Siciliane IGP",
           "ingredients": "Vino rosso strutturato, con sentori di mora, frutti di bosco e pepe nero. Al palato caldo, speziato e avvolgente.",
-          "price": 6.0
+          "price": 6
         },
         {
           "name": "NERO D’AVOLA – Sicilia DOC",
@@ -925,29 +925,29 @@
       "name": "BIRRE",
       "items": [
         {
-          "name": "CHIMAY RED",
-          "ingredients": "",
-          "price": 8
+          "name": "CHIMAY RED 33cl",
+          "ingredients": "Birra trappista belga dal colore ramato, con sentori di caramello e frutta matura. Al palato morbida, intensa e piacevolmente maltata., Stile: Belgian Dubbel, Gradazione alcolica: 7% vol.",
+          "price": 8.0
         },
         {
-          "name": "LEFFE BLONDE",
-          "ingredients": "",
-          "price": 5
+          "name": "LEFFE BLONDE 33cl",
+          "ingredients": "Birra belga d’abbazia dal colore dorato, con sentori di malto, frutta e spezie. Al palato morbida, equilibrata e delicatamente dolce., Stile: Belgian Blonde Ale, Gradazione alcolica: 6,6% vol.",
+          "price": 5.0
         },
         {
-          "name": "FRANZISKANER",
-          "ingredients": "",
-          "price": 5
+          "name": "FRANZISKANER 50cl",
+          "ingredients": "Birra di frumento tedesca, naturalmente torbida, con caratteristici sentori di banana e chiodi di garofano. Al palato fresca, morbida e cremosa., Stile: Hefeweizen, Gradazione alcolica: 5% vol.",
+          "price": 5.0
         },
         {
-          "name": "BECK'",
-          "ingredients": "",
-          "price": 4
+          "name": "BECK'S 33cl",
+          "ingredients": "Birra tedesca dal colore dorato, con delicate note di malto e luppolo. Al palato fresca, secca e piacevolmente amarognola., Stile: German Pilsner, Gradazione alcolica: 5% vol.",
+          "price": 4.0
         },
         {
-          "name": "LA CHOUFFE",
-          "ingredients": "",
-          "price": 7
+          "name": "LA CHOUFFE 33cl",
+          "ingredients": "Birra belga dal colore dorato, con sentori di agrumi, frutta e coriandolo. Al palato aromatica, speziata e delicatamente amarognola., Stile: Belgian Strong Golden Ale, Gradazione alcolica: 8% vol.",
+          "price": 7.0
         }
       ]
     },
