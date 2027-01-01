@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T19:59:32",
+  "generated_at": "2027-01-01T20:00:50",
   "categories": [
     {
       "name": "DRINK SPECIAL",
@@ -37,11 +37,6 @@
         {
           "name": "MAGGIE WINE",
           "ingredients": "TEQUILA CHIARA, SUCCO DI LIME, SCIROPPO DI ZUCCHERO, VINO ROSSO",
-          "price": 10
-        },
-        {
-          "name": "ARANGIN",
-          "ingredients": "GIN, CAMPARI, SCIROPPO DI ZUCCHERO, SUCCO DI LIME, SUCCO D'ARANCIA",
           "price": 10
         },
         {
