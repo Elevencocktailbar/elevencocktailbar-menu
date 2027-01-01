@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T19:20:38",
+  "generated_at": "2027-01-01T19:59:32",
   "categories": [
     {
       "name": "DRINK SPECIAL",
@@ -35,6 +35,16 @@
           "price": 10
         },
         {
+          "name": "MAGGIE WINE",
+          "ingredients": "TEQUILA CHIARA, SUCCO DI LIME, SCIROPPO DI ZUCCHERO, VINO ROSSO",
+          "price": 10
+        },
+        {
+          "name": "ARANGIN",
+          "ingredients": "GIN, CAMPARI, SCIROPPO DI ZUCCHERO, SUCCO DI LIME, SUCCO D'ARANCIA",
+          "price": 10
+        },
+        {
           "name": "WANDA",
           "ingredients": "TEQUILA CHIARA, TRIPLE SEC, SUCCO DI LIMONE, SCIROPPO LAVANDA, FOAMER",
           "price": 10
@@ -48,12 +58,47 @@
           "name": "NEW YORK",
           "ingredients": "AMARETTO DISARONNO, SCIROPPO DI ZUCCHERO, SUCCO DI LIMONE, ANGOSTURA, FOAMER, VINO ROSSO, GRANATINA",
           "price": 10
+        },
+        {
+          "name": "GINKHANA",
+          "ingredients": "GIN, WERMOUTH ROSSO, SUCCO ANANAS, GRANATINA, FOAMER",
+          "price": 10
+        },
+        {
+          "name": "CRIMSON FIRE",
+          "ingredients": "JACK DANIEL'S FIRE, CORDIALE CAMOMILLA, SUCCO DI MELAGRANA, SUCCO DI LIME, FOAMER",
+          "price": 10.0
+        },
+        {
+          "name": "TROPICAL FADE",
+          "ingredients": "MALIBU, BATIDA DE COCO, SUCCO D'ARANCIA, SUCCO D'ANANAS, SCIROPPO DI FRAGOLA",
+          "price": 10.0
         }
       ]
     },
     {
       "name": "DRINK IBA",
       "items": [
+        {
+          "name": "MONKEY GLAND",
+          "ingredients": "GIN, SUCCO D'ARANCIA, ASSENZIO, GRANATINA",
+          "price": 8
+        },
+        {
+          "name": "NAKED AND FAMOUS",
+          "ingredients": "TEQUILA SCURA, CHARTREUSE GIALLA, APEROL, SUCCO DI LIME",
+          "price": 8
+        },
+        {
+          "name": "JOHN COLLINS",
+          "ingredients": "GIN, SUCCO DI LIMONE, SCIROPPO DI ZUCCHERO, SODA",
+          "price": 8
+        },
+        {
+          "name": "MANHATTAN",
+          "ingredients": "WHISKY RYE, VERMOUTH ROSSO DOLCE, ANGOSTURA",
+          "price": 8
+        },
         {
           "name": "BASIL SMASH",
           "ingredients": "GIN, SUCCO DI LIMONE, SCIROPPO DI ZUCCHERO, BASILICO",
@@ -65,8 +110,23 @@
           "price": 8
         },
         {
+          "name": "GRAND MARGARITA",
+          "ingredients": "TEQUILA BIANCA, GRAND MARNIER, SUCCO DI LIME",
+          "price": 8
+        },
+        {
+          "name": "DARK 'N' STORMY",
+          "ingredients": "GINGER BEER, DARK RUM",
+          "price": 8
+        },
+        {
           "name": "BLOODY MARY",
           "ingredients": "VODKA, SUCCO POMODORO, SUCCO LIMONE, SALSA WORCHESTERSHIRE, TABASCO, PIZZICO SALE, PIZZICO PEPE",
+          "price": 8
+        },
+        {
+          "name": "MARY PICKFORD",
+          "ingredients": "RUM BIANCO, SUCCO ANANAS, MARASCHINO LUXARDO, SCIROPPO GRANATINA",
           "price": 8
         },
         {
@@ -80,6 +140,11 @@
           "price": 8
         },
         {
+          "name": "DAIQUIRI",
+          "ingredients": "RUM BIANCO, SUCCO DI LIME, ZUCCHERO",
+          "price": 8
+        },
+        {
           "name": "AMERICANO",
           "ingredients": "CAMPARI, VERMOUTH ROSSO, SODA",
           "price": 8
@@ -90,13 +155,33 @@
           "price": 8
         },
         {
+          "name": "CHARTREUSE SWIZZLE",
+          "ingredients": "CHARTREUSE GREEN, SUCCO ANANAS, SUCCO DI LIME, FALERNUM",
+          "price": 8
+        },
+        {
           "name": "CARDINALE",
           "ingredients": "GIN, VERMOUTH DRY, CAMPARI",
           "price": 8
         },
         {
+          "name": "TEQUILA SUNRISE",
+          "ingredients": "TEQUILA, SUCCO D'ARANCIA, GRANATINA",
+          "price": 8
+        },
+        {
           "name": "BOULEVARDIER",
           "ingredients": "BOURBON, CAMPARI, VERMOUTH ROSSO",
+          "price": 8
+        },
+        {
+          "name": "RUSSIAN SPRING PUNCH",
+          "ingredients": "VODKA, SUCCO DI LIMONE, CREMA DE CASSIS, SCIROPPO DI ZUCCHERO, PROSECCO",
+          "price": 8
+        },
+        {
+          "name": "CAIPIRINHA",
+          "ingredients": "CACHACA, SUCCO DI LIME, ZUCCHERO DI CANNA",
           "price": 8
         },
         {
@@ -120,8 +205,18 @@
           "price": 8
         },
         {
+          "name": "TOMMY'S MARGARITA",
+          "ingredients": "TEQUILA SCURA, SUCCO DI LIME, SCIROPPO D'AGAVE",
+          "price": 8
+        },
+        {
           "name": "SPRITZ",
           "ingredients": "PROSECCO, APEROL, SPLASH DI SODA",
+          "price": 8
+        },
+        {
+          "name": "FRENCH MARTINI",
+          "ingredients": "VODKA, LIQUORE LAMPONE, SUCCO ANANAS",
           "price": 8
         },
         {
@@ -145,13 +240,28 @@
           "price": 8
         },
         {
+          "name": "LAST WORD",
+          "ingredients": "GIN, CHARTEUSE GREEN, MARASCHINO LUXARDO, SUCCO DI LIME",
+          "price": 8
+        },
+        {
           "name": "PALOMA",
           "ingredients": "TEQUILA CHIARA, SUCCO DI LIME, SCIROPPO DI AGAVE, SALE, TONICA POMPELMO",
           "price": 8
         },
         {
+          "name": "JUNGLE BIRD",
+          "ingredients": "DARK RUM, CAMPARI, SUCCO D'ANANAS, SUCCO DI LIME, SCIROPPO DI ZUCCHERO",
+          "price": 8
+        },
+        {
           "name": "MOSKOW MULE",
           "ingredients": "VODKA, GINGER BEER, SUCCO DI LIME",
+          "price": 8
+        },
+        {
+          "name": "TIPPERARY",
+          "ingredients": "IRISH WHISKY, VERMOUTH ROSSO DOLCE, CHARTEUSE VERDE, ANGOSTURA",
           "price": 8
         },
         {
@@ -180,6 +290,11 @@
           "price": 8
         },
         {
+          "name": "NEGRITO",
+          "ingredients": "TEQUILA, CAMPARI, VERMOUTH ROSSO",
+          "price": 8
+        },
+        {
           "name": "GIN LEMON",
           "ingredients": "GIN, LEMONSODA",
           "price": 8
@@ -190,8 +305,43 @@
           "price": 8
         },
         {
+          "name": "ORANGE BLOSSOM",
+          "ingredients": "GIN, SUCCO D'ARANCIA",
+          "price": 8
+        },
+        {
           "name": "LONDON MULE",
           "ingredients": "GIN, GINGER BEER, SUCCO DI LIME",
+          "price": 8
+        },
+        {
+          "name": "RUM COOLER",
+          "ingredients": "RUM SCURO, FETTA DI ARANCIA, FETTA DI LIME, FETTA DI LIMONE, ZUCCHERO DI CANNA, GINGER ALE",
+          "price": 8
+        },
+        {
+          "name": "MIAMI ICED TEA",
+          "ingredients": "VODKA, GIN, RUM BIANCO, BLU CURACAO, SCIROPPO DI ZUCCHERO, SUCCO DI LIMONE, LEMONSODA",
+          "price": 8
+        },
+        {
+          "name": "EL PRESIDENTE",
+          "ingredients": "RUM GOLD, VERMOUTH DRY, COINTREAU, GRANATINA, ANGOSTURA BITTER",
+          "price": 8
+        },
+        {
+          "name": "GODMOTHER",
+          "ingredients": "VODKA, AMARETTO DISARONNO",
+          "price": 8
+        },
+        {
+          "name": "VODKA REDBULL",
+          "ingredients": "VODKA, RED BULL",
+          "price": 8
+        },
+        {
+          "name": "MI.TO.",
+          "ingredients": "CAMPARI, VERMOUTH ROSSO",
           "price": 8
         },
         {
@@ -212,6 +362,11 @@
         {
           "name": "GIN TONIC",
           "ingredients": "GIN, KINLEY TONICA",
+          "price": 8
+        },
+        {
+          "name": "PINK LADY",
+          "ingredients": "GIN, TRIPLE SEC, SUCCO DI LIMONE, GRANATINA",
           "price": 8
         },
         {
