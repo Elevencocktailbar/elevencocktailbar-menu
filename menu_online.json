@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T20:45:15",
+  "generated_at": "2027-01-01T20:53:46",
   "categories": [
     {
       "name": "DRINK SPECIAL",
@@ -65,23 +65,8 @@
       "name": "DRINK IBA",
       "items": [
         {
-          "name": "MONKEY GLAND",
-          "ingredients": "GIN, SUCCO D'ARANCIA, ASSENZIO, GRANATINA",
-          "price": 8
-        },
-        {
-          "name": "NAKED AND FAMOUS",
-          "ingredients": "TEQUILA SCURA, CHARTREUSE GIALLA, APEROL, SUCCO DI LIME",
-          "price": 8
-        },
-        {
           "name": "JOHN COLLINS",
           "ingredients": "GIN, SUCCO DI LIMONE, SCIROPPO DI ZUCCHERO, SODA",
-          "price": 8
-        },
-        {
-          "name": "MANHATTAN",
-          "ingredients": "WHISKY RYE, VERMOUTH ROSSO DOLCE, ANGOSTURA",
           "price": 8
         },
         {
@@ -107,11 +92,6 @@
         {
           "name": "BLOODY MARY",
           "ingredients": "VODKA, SUCCO POMODORO, SUCCO LIMONE, SALSA WORCHESTERSHIRE, TABASCO, PIZZICO SALE, PIZZICO PEPE",
-          "price": 8
-        },
-        {
-          "name": "MARY PICKFORD",
-          "ingredients": "RUM BIANCO, SUCCO ANANAS, MARASCHINO LUXARDO, SCIROPPO GRANATINA",
           "price": 8
         },
         {
@@ -150,18 +130,8 @@
           "price": 8
         },
         {
-          "name": "TEQUILA SUNRISE",
-          "ingredients": "TEQUILA, SUCCO D'ARANCIA, GRANATINA",
-          "price": 8
-        },
-        {
           "name": "BOULEVARDIER",
           "ingredients": "BOURBON, CAMPARI, VERMOUTH ROSSO",
-          "price": 8
-        },
-        {
-          "name": "RUSSIAN SPRING PUNCH",
-          "ingredients": "VODKA, SUCCO DI LIMONE, CREMA DE CASSIS, SCIROPPO DI ZUCCHERO, PROSECCO",
           "price": 8
         },
         {
@@ -187,11 +157,6 @@
         {
           "name": "MARGARITA",
           "ingredients": "TEQUILA CHIARA, TRIPLE SEC, SUCCO DI LIME",
-          "price": 8
-        },
-        {
-          "name": "TOMMY'S MARGARITA",
-          "ingredients": "TEQUILA SCURA, SUCCO DI LIME, SCIROPPO D'AGAVE",
           "price": 8
         },
         {
@@ -242,11 +207,6 @@
         {
           "name": "MOSKOW MULE",
           "ingredients": "VODKA, GINGER BEER, SUCCO DI LIME",
-          "price": 8
-        },
-        {
-          "name": "TIPPERARY",
-          "ingredients": "IRISH WHISKY, VERMOUTH ROSSO DOLCE, CHARTEUSE VERDE, ANGOSTURA",
           "price": 8
         },
         {
