@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T20:53:46",
+  "generated_at": "2027-01-01T21:02:12",
   "categories": [
     {
       "name": "DRINK SPECIAL",
@@ -65,11 +65,6 @@
       "name": "DRINK IBA",
       "items": [
         {
-          "name": "JOHN COLLINS",
-          "ingredients": "GIN, SUCCO DI LIMONE, SCIROPPO DI ZUCCHERO, SODA",
-          "price": 8
-        },
-        {
           "name": "BASIL SMASH",
           "ingredients": "GIN, SUCCO DI LIMONE, SCIROPPO DI ZUCCHERO, BASILICO",
           "price": 8
@@ -77,16 +72,6 @@
         {
           "name": "ILLEGAL",
           "ingredients": "TEQUILA GOLD, RUM BIANCO, FALERNUM, MARASCHINO LUXARDO, SUCCO DI LIME, SCIROPPO DI ZUCCHERO, FOAMER",
-          "price": 8
-        },
-        {
-          "name": "GRAND MARGARITA",
-          "ingredients": "TEQUILA BIANCA, GRAND MARNIER, SUCCO DI LIME",
-          "price": 8
-        },
-        {
-          "name": "DARK 'N' STORMY",
-          "ingredients": "GINGER BEER, DARK RUM",
           "price": 8
         },
         {
@@ -105,11 +90,6 @@
           "price": 8
         },
         {
-          "name": "DAIQUIRI",
-          "ingredients": "RUM BIANCO, SUCCO DI LIME, ZUCCHERO",
-          "price": 8
-        },
-        {
           "name": "AMERICANO",
           "ingredients": "CAMPARI, VERMOUTH ROSSO, SODA",
           "price": 8
@@ -120,11 +100,6 @@
           "price": 8
         },
         {
-          "name": "CHARTREUSE SWIZZLE",
-          "ingredients": "CHARTREUSE GREEN, SUCCO ANANAS, SUCCO DI LIME, FALERNUM",
-          "price": 8
-        },
-        {
           "name": "CARDINALE",
           "ingredients": "GIN, VERMOUTH DRY, CAMPARI",
           "price": 8
@@ -132,11 +107,6 @@
         {
           "name": "BOULEVARDIER",
           "ingredients": "BOURBON, CAMPARI, VERMOUTH ROSSO",
-          "price": 8
-        },
-        {
-          "name": "CAIPIRINHA",
-          "ingredients": "CACHACA, SUCCO DI LIME, ZUCCHERO DI CANNA",
           "price": 8
         },
         {
@@ -165,11 +135,6 @@
           "price": 8
         },
         {
-          "name": "FRENCH MARTINI",
-          "ingredients": "VODKA, LIQUORE LAMPONE, SUCCO ANANAS",
-          "price": 8
-        },
-        {
           "name": "PINA COLADA",
           "ingredients": "RUM BIANCO, BATIDA DE COCO, SUCCO ANANAS",
           "price": 8
@@ -190,18 +155,8 @@
           "price": 8
         },
         {
-          "name": "LAST WORD",
-          "ingredients": "GIN, CHARTEUSE GREEN, MARASCHINO LUXARDO, SUCCO DI LIME",
-          "price": 8
-        },
-        {
           "name": "PALOMA",
           "ingredients": "TEQUILA CHIARA, SUCCO DI LIME, SCIROPPO DI AGAVE, SALE, TONICA POMPELMO",
-          "price": 8
-        },
-        {
-          "name": "JUNGLE BIRD",
-          "ingredients": "DARK RUM, CAMPARI, SUCCO D'ANANAS, SUCCO DI LIME, SCIROPPO DI ZUCCHERO",
           "price": 8
         },
         {
