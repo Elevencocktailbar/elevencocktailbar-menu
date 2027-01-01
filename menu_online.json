@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T21:02:12",
+  "generated_at": "2027-01-01T21:05:02",
   "categories": [
     {
       "name": "DRINK SPECIAL",
@@ -162,11 +162,6 @@
         {
           "name": "MOSKOW MULE",
           "ingredients": "VODKA, GINGER BEER, SUCCO DI LIME",
-          "price": 8
-        },
-        {
-          "name": "SEX ON THE BEACH",
-          "ingredients": "VODKA, PEACHTREE, SUCCO D'ARANCIA, SUCCO DI MIRTILLO ROSSO",
           "price": 8
         },
         {
