@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T20:03:31",
+  "generated_at": "2027-01-01T20:06:21",
   "categories": [
     {
       "name": "DRINK SPECIAL",
@@ -35,11 +35,6 @@
           "price": 10
         },
         {
-          "name": "MAGGIE WINE",
-          "ingredients": "TEQUILA CHIARA, SUCCO DI LIME, SCIROPPO DI ZUCCHERO, VINO ROSSO",
-          "price": 10
-        },
-        {
           "name": "WANDA",
           "ingredients": "TEQUILA CHIARA, TRIPLE SEC, SUCCO DI LIMONE, SCIROPPO LAVANDA, FOAMER",
           "price": 10
@@ -52,11 +47,6 @@
         {
           "name": "NEW YORK",
           "ingredients": "AMARETTO DISARONNO, SCIROPPO DI ZUCCHERO, SUCCO DI LIMONE, ANGOSTURA, FOAMER, VINO ROSSO, GRANATINA",
-          "price": 10
-        },
-        {
-          "name": "GINKHANA",
-          "ingredients": "GIN, WERMOUTH ROSSO, SUCCO ANANAS, GRANATINA, FOAMER",
           "price": 10
         },
         {
