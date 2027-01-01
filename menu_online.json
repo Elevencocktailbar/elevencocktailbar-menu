@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T21:05:02",
+  "generated_at": "2027-01-01T21:26:19",
   "categories": [
     {
       "name": "DRINK SPECIAL",
@@ -522,27 +522,27 @@
         {
           "name": "CHIMAY RED 33cl",
           "ingredients": "Birra trappista belga dal colore ramato, con sentori di caramello e frutta matura. Al palato morbida, intensa e piacevolmente maltata., Stile: Belgian Dubbel, Gradazione alcolica: 7% vol.",
-          "price": 8
+          "price": 8.0
         },
         {
-          "name": "LEFFE BLONDE 33",
+          "name": "LEFFE BLONDE 33cl",
           "ingredients": "Birra belga d’abbazia dal colore dorato, con sentori di malto, frutta e spezie. Al palato morbida, equilibrata e delicatamente dolce., Stile: Belgian Blonde Ale, Gradazione alcolica: 6,6% vol.",
-          "price": 5
+          "price": 5.0
         },
         {
           "name": "FRANZISKANER 50cl",
           "ingredients": "Birra di frumento tedesca, naturalmente torbida, con caratteristici sentori di banana e chiodi di garofano. Al palato fresca, morbida e cremosa., Stile: Hefeweizen, Gradazione alcolica: 5% vol.",
-          "price": 5
+          "price": 5.0
         },
         {
           "name": "BECK'S 33cl",
           "ingredients": "Birra tedesca dal colore dorato, con delicate note di malto e luppolo. Al palato fresca, secca e piacevolmente amarognola., Stile: German Pilsner, Gradazione alcolica: 5% vol.",
-          "price": 4
+          "price": 4.0
         },
         {
-          "name": "LA CHOUFFE 33",
+          "name": "LA CHOUFFE 33cl",
           "ingredients": "Birra belga dal colore dorato, con sentori di agrumi, frutta e coriandolo. Al palato aromatica, speziata e delicatamente amarognola., Stile: Belgian Strong Golden Ale, Gradazione alcolica: 8% vol.",
-          "price": 7
+          "price": 7.0
         }
       ]
     },
