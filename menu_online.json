@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T20:06:21",
+  "generated_at": "2027-01-01T20:45:15",
   "categories": [
     {
       "name": "DRINK SPECIAL",
@@ -275,11 +275,6 @@
           "price": 8
         },
         {
-          "name": "NEGRITO",
-          "ingredients": "TEQUILA, CAMPARI, VERMOUTH ROSSO",
-          "price": 8
-        },
-        {
           "name": "GIN LEMON",
           "ingredients": "GIN, LEMONSODA",
           "price": 8
@@ -290,43 +285,8 @@
           "price": 8
         },
         {
-          "name": "ORANGE BLOSSOM",
-          "ingredients": "GIN, SUCCO D'ARANCIA",
-          "price": 8
-        },
-        {
           "name": "LONDON MULE",
           "ingredients": "GIN, GINGER BEER, SUCCO DI LIME",
-          "price": 8
-        },
-        {
-          "name": "RUM COOLER",
-          "ingredients": "RUM SCURO, FETTA DI ARANCIA, FETTA DI LIME, FETTA DI LIMONE, ZUCCHERO DI CANNA, GINGER ALE",
-          "price": 8
-        },
-        {
-          "name": "MIAMI ICED TEA",
-          "ingredients": "VODKA, GIN, RUM BIANCO, BLU CURACAO, SCIROPPO DI ZUCCHERO, SUCCO DI LIMONE, LEMONSODA",
-          "price": 8
-        },
-        {
-          "name": "EL PRESIDENTE",
-          "ingredients": "RUM GOLD, VERMOUTH DRY, COINTREAU, GRANATINA, ANGOSTURA BITTER",
-          "price": 8
-        },
-        {
-          "name": "GODMOTHER",
-          "ingredients": "VODKA, AMARETTO DISARONNO",
-          "price": 8
-        },
-        {
-          "name": "VODKA REDBULL",
-          "ingredients": "VODKA, RED BULL",
-          "price": 8
-        },
-        {
-          "name": "MI.TO.",
-          "ingredients": "CAMPARI, VERMOUTH ROSSO",
           "price": 8
         },
         {
@@ -347,11 +307,6 @@
         {
           "name": "GIN TONIC",
           "ingredients": "GIN, KINLEY TONICA",
-          "price": 8
-        },
-        {
-          "name": "PINK LADY",
-          "ingredients": "GIN, TRIPLE SEC, SUCCO DI LIMONE, GRANATINA",
           "price": 8
         },
         {
